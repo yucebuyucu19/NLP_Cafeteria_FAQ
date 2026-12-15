@@ -1,0 +1,42 @@
+{
+    "source": "Self-created fictional cafeteria dataset",
+    "rules": [
+        {
+            "intent": "hours",
+            "question": "When is the cafeteria open?",
+            "answer": "The cafeteria is open Monday to Friday from 08:00 to 15:00. It is closed on weekends."
+        },
+        {
+            "intent": "payment",
+            "question": "Which payment methods are accepted?",
+            "answer": "You can pay by cash or bank card."
+        },
+        {
+            "intent": "takeaway",
+            "question": "Is takeaway available?",
+            "answer": "Yes, takeaway is available for breakfast and lunch."
+        }
+    ],
+    "menu": {
+        "monday": {
+            "breakfast": "Oatmeal with berries",
+            "lunch": "Chicken rice bowl"
+        },
+        "tuesday": {
+            "breakfast": "Pancakes with jam",
+            "lunch": "Lentil soup and bread"
+        },
+        "wednesday": {
+            "breakfast": "Scrambled eggs and toast",
+            "lunch": "Baked potatoes with cheese"
+        },
+        "thursday": {
+            "breakfast": "Yogurt and granola",
+            "lunch": "Vegetable pasta"
+        },
+        "friday": {
+            "breakfast": "Porridge with apple",
+            "lunch": "Fish with mashed potatoes"
+        }
+    }
+}
